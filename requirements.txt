@@ -1,0 +1,11 @@
+streamlit==1.40.1
+transformers==4.46.3
+torch==2.5.1
+huggingface_hub==0.26.2
+numpy==1.26.4
+
+datasets==3.1.0
+
+pyarrow==19.0.1
+accelerate==1.2.0
+scikit-learn==1.5.2
